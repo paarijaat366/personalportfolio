@@ -1,34 +1,39 @@
-// src/components/Projects.jsx
-import ProjectRow from "./ProjectsRow";
-
-const projectsData = [
-  {
-    id: 1,
-    title: "Titanium iPhone clone",
-    description:
-      "A modern front end clone of iPhone titanium containing animations using different libraries.",
-    image: "/Screenshot.png", // put any image or placeholder
-    link: "https://iphone-clone-by-paarijaat.netlify.app/",
-    isExternal: true,
-  },
-];
+import React from 'react'
+import { projects } from '../../data/project'
 
 const Projects = () => {
   return (
+    <div className="items-center justify-between mt-20" id="portfolio">
+      <h1 className="text-5xl font-[Barlow_Condensed] tracking-[1.5px] uppercase text-center">My Projects</h1>
+      <br />
 
-    <section id="section" className="min-h-screen bg-neutral-950 text-white py-24 bg-[url(/bg.png)] bg-cover bg-center mt-20">
-      <h1 className="text-6xl ml-10 mt-20 font-serif justify-center font-bold">My Projects</h1>
-      <div className="max-w-7xl mx-auto px-6 space-y-32 mt-30">
-        {projectsData.map((project, index) => (
-          <ProjectRow
+      <div className="mx-auto w-[80%] h-[50%] flex items-center mt-5 justify-between">
+        {projects.map((project) => (
+          <a
             key={project.id}
-            project={project}
-            reverse={index % 2 !== 0}
-          />
+            href={project.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-[70%] h-full flex flex-col items-center justify-between mt-5 bg-linear-to-r from-gray-300 to-white p-4 m-5 rounded-lg shadow-lg border-solid border-2 border-gray-300 no-underline focus-visible:outline-2 focus-visible:outline-offset-4"
+          >
+            <h2 className="text-2xl font-bold mb-4 text-gray-800 font-arial text-center m-5 font-[Barlow_Condensed] tracking-[1.5px] uppercase">
+              {project.title}
+            </h2>
+            {project.img && (
+              <img
+                src={project.img}
+                alt={project.title}
+                className={project.imgclassName || "w-full h-full object-cover mb-4 rounded-lg"}
+              />
+            )}
+            <p className="text-xs font-bold text-gray-600 text-center font-arial m-5 ">
+              {project.description}
+            </p>
+          </a>
         ))}
       </div>
-    </section>
-  );
-};
+    </div>
+  )
+}
 
-export default Projects;
+export default Projects

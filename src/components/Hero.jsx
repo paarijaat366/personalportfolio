@@ -1,30 +1,18 @@
 import React from 'react'
-import { Vortex } from './ui/vortex'
 
 const Hero = () => {
   return (
-    <div>
-      <Vortex
-        backgroundColor="black"
-        rangeY={800}
-        particleCount={500}
-        baseHue={120}
-        className="flex items-center flex-col justify-center px-2 md:px-10 w-full h-[80vh]"
-      >
-        <h2 className="text-white text-2xl md:text-6xl font-bold text-center items-center fadeInUp-animation">
-          Building designs that seems Magical
-        </h2>
-        <p className="text-white text-sm md:text-2xl max-w-xl mt-6 text-center items-center fadeInUp-animation">
-          Hello! I'm Paarijaat Awasthi. A modern front end developer based in India.
-        </p>
-        <div className="flex flex-col sm:flex-row items-center gap-4 mt-6">
-          <a href="#section" className='px-4 py-2 bg-blue-600 hover:bg-blue-700 transition duration-200 rounded-lg text-white shadow-[0px_2px_0px_0px_#FFFFFF40_inset] mt-4 fadeInUp-animation'>
-            Show My Work
-          </a>
-        </div>
-      </Vortex>
-
-    </div>
+    <div className='w-full h-[90vh] relative flex justify-center items-center' id='hero'>
+      <img src="hero.jpg" alt="main hero image" className='w-full h-[90vh] object-cover'/>
+      <div className="absolute left-1/2 transform -translate-x-1/2 text-center  font-bold ">
+      <h2 className="text-2xl md:text-4xl font-bold  mb-4 text-gray-800 font-['Barlow_Condensed']">Hello, I am</h2>
+        <h1 className="text-4xl md:text-6xl  mb-4 text-black font-['Barlow_Condensed'] tracking-[1.5px]"> Paarijaat Awasthi</h1>
+        <br />
+        <p className="text-lg md:text-xl text-gray-600 font-['Barlow_Condensed'] tracking-[1.5px]">Co-founder of Nexwith. A passionate Full Stack Developer, SEO specialist and digital marketer, and copywriter.</p>
+      </div>
+      <div className="absolute bottom-0 left-0 w-full h-1/4 "></div>
+      </div>
+    
   )
 }
 
