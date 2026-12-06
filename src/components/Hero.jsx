@@ -3,7 +3,7 @@ import React from 'react'
 const Hero = () => {
   return (
     <div className='w-full h-[90vh] relative flex justify-center items-center' id='hero'>
-      <img src="hero.jpg" alt="main hero image" className='w-full h-[90vh] object-cover'/>
+      <img src="hero.webp" alt="main hero image" className='w-full h-[90vh] object-cover'/>
       <div className="absolute left-1/2 transform -translate-x-1/2 text-center  font-bold ">
       <h2 className="text-2xl md:text-4xl font-bold  mb-4 text-gray-800 font-['Barlow_Condensed']">Hello, I am</h2>
         <h1 className="text-4xl md:text-6xl  mb-4 text-black font-['Barlow_Condensed'] tracking-[1.5px]"> Paarijaat Awasthi</h1>
